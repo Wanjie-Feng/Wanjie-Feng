@@ -1,4 +1,4 @@
-# Wanjie Feng 冯万杰
+# Wanjie Feng
 
 [Homepage](https://wanjie-feng.github.io/) · [Publications](https://wanjie-feng.github.io/#papers) · [ORCID](https://orcid.org/0009-0006-5206-4454) · [Email](mailto:2315033020@qq.com)
 
