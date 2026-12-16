@@ -10,7 +10,6 @@ I study how genetic variation and DNA methylation relate to gene expression and 
 
 - [**GenoRetriever**](https://github.com/Wanjie-Feng/GenoRetriever) — Resources for modeling transcription initiation in plant genomes.
 - [**SoyDNGP**](https://github.com/Wanjie-Feng/SoyDNGP) — Deep learning for genomic prediction in soybean breeding.
-- [**easyQTLseq**](https://github.com/Wanjie-Feng/easyQTLseq) — An R package for QTL-seq analysis.
 
 ## Selected publications
 
